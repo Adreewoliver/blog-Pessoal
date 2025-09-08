@@ -3,25 +3,32 @@ body {
     background-image: url("assets/direcao-da-seta-de-prata-abstrata-em-fundo-preto-futurista-de-luxo-moderno_33869-1726.jpg");
     background-size: cover;
     background-repeat: no-repeat;
-    color: white;
-    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(47, 122, 193);
+    font-family: 'Inconsolata', monospace;
     justify-content: center;
     align-items: center;
     text-align: center;
     font-size: 20px;
-
+    flood-color: rgb(158, 210, 234);
 }
 
 img {
-    width: 200px;
-    border-radius: 80%;
+    width: 100px;
+    border-radius: 25%;
     border: solid black;
     border: 50%;
     justify-content: center;
-    align-items: first baseline;
+    align-items: center;
 }
 button{
     width: 100px;
+    height: 40px;
+    margin: 5px;
+    color: rgb(255, 255, 255);
+    background: #1e1b56;
+    background:  linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+    align-items: center;
+    flood-color: rgb(158, 210, 234);
 }
 
 h1 {
@@ -37,4 +44,43 @@ h1 {
     width: 300px;
     margin: 0 auto;
     color: white;
+}
+
+header {
+    display: flex;
+    flex-direction:column-reverse;
+    border: solid;
+    border-color: rgb(27, 66, 83);
+    border-width: 8px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-image: url("assets/fundo-header.jpg");
+    font-variant-position: super;
+    text-align: center;
+    justify-content: center 2;    
+    align-items: center 2
+    flood-color: rgb(158, 210, 234);
+;
+   
+
+}
+header img{
+    align-items: center;
+    justify-content: center;
+}
+
+main {
+    border: solid;
+    margin: 8px;
+    list-style: none;
+}
+main li{
+    list-style: none;
+    margin: 8px;
+}
+footer
+{
+    border: solid;
+    border-width: 8px;
+    margin: 8px;
 }
